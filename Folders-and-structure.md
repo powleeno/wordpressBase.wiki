@@ -144,5 +144,4 @@ The order in which hooks are written is in conformity with Wordpress’ Plugin A
 
 Below is a rough schematic of how **Wp-Base** is laid out. In all, it is a rather common Wordpress theme structure.
 
-
-[ scheme ]
+![scheme](http://picpaste.com/pics/8CePEzjL.1457733042.png)
