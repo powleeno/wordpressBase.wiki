@@ -99,15 +99,15 @@ One of the aspects about this folder is that the line that keeps its `vendor/` a
 
 **CMB2**  
 <http://github.com/WebDevStudios/CMB2/>  
-*“CMB2 is a developer's toolkit for building metaboxes, custom fields, and forms for WordPress [...].”*
+“CMB2 is a developer's toolkit for building metaboxes, custom fields, and forms for WordPress [...].”
 
 **WP Custom Post Type Class v1.3.3**  
 <http://github.com/jjgrainger/wp-custom-post-type-class/>  
-*“A single class to help you build more advanced custom post types quickly.”*
+“A single class to help you build more advanced custom post types quickly.”
 
 **Top Bar Walker**  
 <http://gist.github.com/mirzap/4046020/>  
-*“WordPress Walker for ZURB's **Foundation** Top Bar. Customize the output of menus for **Foundation** top bar classes and add descriptions.”*
+“WordPress Walker for ZURB's **Foundation** Top Bar. Customize the output of menus for **Foundation** top bar classes and add descriptions.”
 
 ### 1.3.2) includes/base/
 
